@@ -1,0 +1,67 @@
+
+{
+  "personalInfo": {
+    "name": "Jayro D. Oclarit",
+    "role": "BSIT Student | Aspiring Web Developer",
+    "tagline": "Passionate about technology, creativity, and building meaningful digital experiences.",
+    "profileImage": "images/profile.jpg",
+    "about": "I'm Jayro D. Oclarit, a BSIT student who is passionate about technology and creativity. I enjoy gaming, video editing, content creation, and music. I'm always interested in learning new skills, exploring new ideas, and improving myself as I work toward becoming a skilled web developer.",
+    "goal": "Improve my programming skills and build useful websites and applications that can make a positive impact.",
+    "email": "jayrooclarit@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/ProbablyJay1"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/jayrooclarit-dot"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": ["HTML", "CSS", "JavaScript", "C Programming"]
+    },
+    {
+      "category": "Creative Skills",
+      "items": ["Video Editing", "Creativity"]
+    },
+    {
+      "category": "Personal Skills",
+      "items": ["Communication", "Teamwork"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "year": "2nd Year",
+      "description": "Currently pursuing a degree in Information Technology."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Profile",
+      "description": "A personal webpage showcasing my profile and personal information.",
+      "image": "images/project1.jpg",
+      "technologies": ["HTML", "CSS"],
+      "link": "https://jayrooclarit-dot.github.io/personal-profile/"
+    },
+    {
+      "title": "Calculator",
+      "description": "A simple calculator that performs basic mathematical operations.",
+      "image": "images/project2.jpg",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://jayrooclarit-dot.github.io/calculator/"
+    },
+    {
+      "title": "Chessboard",
+      "description": "A chessboard layout created using HTML and CSS.",
+      "image": "images/project3.jpg",
+      "technologies": ["HTML", "CSS"],
+      "link": "https://jayrooclarit-dot.github.io/chessboard/"
+    }
+  ]
+}
